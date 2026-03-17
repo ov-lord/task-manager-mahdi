@@ -1,0 +1,25 @@
+{
+  "name": "Task Manager",
+  "short_name": "Tasks",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1E201E",
+  "theme_color": "#1E201E",
+  "icons": [
+    {
+      "src": "icon-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

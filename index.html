@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Task Manager</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" sizes="32x32" href="icon-48.png">
+<link rel="shortcut icon" href="icon-48.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<script type="module" src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>Task Dashboard</h1>
+
+<div class="dashboard">
+
+<div class="card overdue">
+<div class="card-title">Overdue</div>
+<div class="card-number">0</div>
+</div>
+
+<div class="card attention">
+<div class="card-title">Attention</div>
+<div class="card-number">0</div>
+</div>
+
+<div class="card new">
+<div class="card-title">New</div>
+<div class="card-number">0</div>
+</div>
+
+</div>
+
+</header>
+
+<section id="filters">
+
+<button data-filter="all">All</button>
+<button data-filter="red">Overdue</button>
+<button data-filter="yellow">Attention</button>
+<button data-filter="normal">New</button>
+
+</section>
+
+<section class="task-form">
+
+<input type="text" id="taskName" placeholder="Enter task">
+
+<select id="taskType">
+        <option value="Acouplement">Acouplement</option>
+        <option value="To Sereniter">To Sereniter</option>
+        <option value="From Sereniter">From Sereniter</option>
+        <option value="To Sereniter Bébé">To Sereniter Bébé</option>
+        <option value="From Sereniter Bébé">From Sereniter Bébé</option>
+        <option value="To Water Bébé">To Water Bébé</option>
+        <option value="To Énergie">To Énergie</option>
+        <option value="XP">XP</option>
+        <option value="Certificat">Certificat</option>
+        <option value="Problem">Problem</option>
+</select>
+
+<button id="addTask">Add Task</button>
+
+</section>
+
+<section class="task-list" id="taskList"></section>
+
+</div>
+
+</body>
+</html>
